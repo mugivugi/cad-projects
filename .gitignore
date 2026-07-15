@@ -1,0 +1,4 @@
+cad_env/
+.cache/
+.vscode-server/
+*.stp
